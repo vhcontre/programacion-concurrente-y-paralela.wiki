@@ -74,7 +74,7 @@ El sistema incluirá procesos intensivos que beneficiarán de la concurrencia y 
 ### **Requerimientos extras**  
 Se considerará un plus la implementación de las siguientes tecnologías:  
 
-✅ **Frontend:** Uso de **ngrx-form** para la gestión de formularios. (https://ngrx-forms.readthedocs.io/en/master/)
+✅ **Frontend:** Uso de **ngrx-form** para la gestión de formularios. (https://ngrx-forms.readthedocs.io/en/master/)   
 ✅ **Backend:** Implementación de **Fluent Validation** y **Fluent API** para la validación y configuración de entidades. 
 
 ---
@@ -84,7 +84,7 @@ Se considerará un plus la implementación de las siguientes tecnologías:
 📌 **Modalidad de Entrega:** 📩 *Repositorio en GitHub*  
 
 🔎 **Se evaluará:**  
-✔ Correcta implementación del **ABM**.  
+✔ Correcta implementación de los **ABM**.  
 ✔ Uso adecuado de **Redux (NGRX)**.  
 ✔ Implementación de **patrones de diseño** en el backend.  
 ✔ Uso eficiente de **programación concurrente y paralela**.  
