@@ -1,4 +1,4 @@
-# Fundamentación
+# Programación Concurrente y Paralela
 
 La asignatura **Optativa 1** se ubica en el primer cuatrimestre del cuarto año según el plan vigente, además no tiene correlativa.
 
