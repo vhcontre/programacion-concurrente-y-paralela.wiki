@@ -1,4 +1,4 @@
-# **Trabajo Práctico: Programación Concurrente y Paralela en .NET**  
+# **Programación Concurrente y Paralela en .NET**  
 
 ## **1. Dominio del Proyecto: Sistema de Gestión para Concesionarias de Autos 🚗**  
 El sistema permitirá administrar la venta y posventa de vehículos en concesionarias, abordando distintos aspectos clave:  
