@@ -1,1 +1,1 @@
-# **📌 UNIDAD 3: Estructuras Paralelas y Paralelismo de Datos**
+# **📌 UNIDAD 3: ESTRUCTURAS PARALELAS Y PARALELISMO DE DATOS**
