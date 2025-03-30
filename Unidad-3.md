@@ -1,0 +1,1 @@
+# **📌 UNIDAD 1: Estructuras Paralelas y Paralelismo de Datos**
