@@ -1,62 +1,92 @@
 # **Trabajo Práctico: Programación Concurrente y Paralela en .NET**  
 
-## **Objetivo**  
-El objetivo de este trabajo práctico es desarrollar una aplicación **Full Stack** utilizando **Angular 13+** para el frontend y **.NET 6+** para el backend. El proyecto deberá contar con un **ABM completo**, integrar lo básico de **Redux (NGRX)** y aplicar **programación concurrente y paralela** en el backend.  
+## **1. Dominio del Proyecto: Sistema de Gestión para Concesionarias de Autos 🚗**  
+El sistema permitirá administrar la venta y posventa de vehículos en concesionarias, abordando distintos aspectos clave:  
+
+🔹 **ABM de Clientes** (gestión de datos personales, historial de compras).  
+🔹 **ABM de Vehículos** (stock, características, precios).  
+🔹 **ABM de Ventas** (facturación, métodos de pago, seguimiento).  
+🔹 **Gestión de Servicios de Posventa** (mantenimiento, garantías, reclamos).  
+🔹 **Reportes y Estadísticas** (rendimiento de ventas, vehículos más vendidos).  
 
 ---
 
-## **1. Requerimientos**  
+## **2. Justificación de Programación Concurrente y Paralela**  
+El sistema incluirá procesos intensivos que beneficiarán de la concurrencia y el paralelismo:  
 
-### **1.1 Frontend**  
-Se solicita el desarrollo del frontend utilizando **Angular 13+** con los siguientes requisitos:  
+### **📌 Procesos concurrentes y paralelos en el backend**  
 
-- Uso de **PrimeNG**.  
-- Implementación de **Formularios Reactivos**.  
-- Uso de una **Tabla con filtros**.  
-- Integración de **Redux (NGRX)**.  
+1. **Generación de reportes históricos de ventas y servicios**  
+   - Procesamiento de grandes volúmenes de datos.  
+   - Uso de **Tareas en segundo plano** (Background Services con `Task.Run` y `Parallel.ForEach`).  
 
-📌 **Repositorio base:** Se proporciona un repositorio base que puedes clonar para iniciar el desarrollo:  
-🔗 [[Repositorio Frontend](https://github.com/vhcontre/programacion-concurrente-y-paralela/)  
+2. **Optimización de tiempos de respuesta en consultas complejas**  
+   - Uso de **Consultas Asíncronas** con `async/await` en Entity Framework Core.  
+   - Reducción del tiempo de carga en listados grandes.  
 
-### **1.2 Backend**  
-El backend deberá desarrollarse con **.NET 6+**, siguiendo buenas prácticas y patrones de diseño:  
+3. **Simulación de disponibilidad de vehículos en múltiples concesionarias**  
+   - Paralelización de consultas a diferentes fuentes de datos.  
+   - Uso de **Parallel LINQ (PLINQ)** para filtrar y analizar información.  
 
-- Implementación del **Patrón Repository**.  
-- Implementación del **Patrón Service**.  
-- Uso de **AutoMapper** para la transformación de objetos.  
-- Uso de **Entity Framework Core** con **MySQL** como base de datos.  
-- Aplicación del principio de **Inyección de Dependencias**.  
-- Implementación de **programación concurrente y paralela** para mejorar el rendimiento en tareas que lo requieran.  
+4. **Notificaciones automáticas a clientes** (recordatorios de mantenimiento, promociones)  
+   - Uso de **colas de mensajes (RabbitMQ o Redis)** para evitar bloqueos en la aplicación.  
+   - Implementación de **Jobs asíncronos** con `IHostedService`.  
+
+5. **Procesamiento de pagos y verificación de stock en paralelo**  
+   - Uso de **Tareas en Paralelo** (`Task.WhenAll`) para ejecutar validaciones simultáneamente.  
+   - Asegurar **consistencia de datos** evitando bloqueos en la base de datos.  
 
 ---
 
-## **2. Requerimientos Opcionales**  
+## **3. Modelo de Datos Inicial**  
+
+### **📌 Entidades principales**  
+
+- **Cliente** (`Id`, `Nombre`, `Apellido`, `Email`, `Teléfono`).  
+- **Vehículo** (`Id`, `Marca`, `Modelo`, `Año`, `Precio`, `Stock`).  
+- **Venta** (`Id`, `ClienteId`, `VehiculoId`, `Fecha`, `Total`).  
+- **ServicioPosventa** (`Id`, `ClienteId`, `TipoServicio`, `Fecha`, `Estado`).  
+
+### **📌 Relaciones**  
+
+- Un **Cliente** puede realizar múltiples **Compras** y solicitar **Servicios de Posventa**.  
+- Un **Vehículo** puede ser vendido múltiples veces.  
+- Un **Servicio de Posventa** pertenece a un único Cliente.  
+
+---
+
+## **4. Tecnologías Utilizadas**  
+
+### **Frontend (Angular 13+)**  
+✅ PrimeNG  
+✅ Formularios Reactivos  
+✅ Tabla con filtros  
+✅ Redux ( https://ngrx.io/)  
+
+### **Backend (.NET 6+)**  
+✅ Patrón Repository  
+✅ Patrón Service  
+✅ AutoMapper  
+✅ Entity Framework Core (MySQL)  
+✅ Inyección de Dependencias  
+✅ **Programación Concurrente y Paralela**  
+
+### **Requerimientos extras**  
 Se considerará un plus la implementación de las siguientes tecnologías:  
 
-✅ **Frontend:** Uso de **ngrx-form** para la gestión de formularios.  
-✅ **Backend:** Implementación de **Fluent Validation** y **Fluent API** para la validación y configuración de entidades.  
+✅ **Frontend:** Uso de **ngrx-form** para la gestión de formularios. (https://ngrx-forms.readthedocs.io/en/master/)
+✅ **Backend:** Implementación de **Fluent Validation** y **Fluent API** para la validación y configuración de entidades. 
 
 ---
 
-## **3. Entregables**  
-El trabajo práctico deberá entregarse en un repositorio con:  
+## **5. Entregables y Evaluación**  
+📌 **Fecha de Entrega:** 📅 *13/06/2025*  
+📌 **Modalidad de Entrega:** 📩 *Repositorio en GitHub*  
 
-- Código fuente del **frontend** y **backend**.  
-- Archivo **README.md** con instrucciones de instalación y ejecución.  
-
----
-
-## **4. Evaluación**  
-Se evaluará:  
-
+🔎 **Se evaluará:**  
 ✔ Correcta implementación del **ABM**.  
 ✔ Uso adecuado de **Redux (NGRX)**.  
-✔ Aplicación de los **patrones de diseño** en el backend.  
-✔ Implementación de **programación concurrente y paralela** en tareas críticas.  
+✔ Implementación de **patrones de diseño** en el backend.  
+✔ Uso eficiente de **programación concurrente y paralela**.  
 ✔ Organización del código y buenas prácticas.  
-
----
-
-### **Fecha de Entrega:** 📅 *13/06/2025*  
-### **Modalidad de Entrega:** 📩 *github*  
 
