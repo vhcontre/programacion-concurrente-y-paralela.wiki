@@ -101,53 +101,53 @@ python run.py
 
 
 > **ABM**
-
+``` markdown
 src/
 ├── app/
 │   ├── core/
 │   │   ├── services/
-│   │   │   ├── task.service.ts       
+│   │   │   ├── task.service.ts
 │   │   ├── models/
 │   │   │   ├── task.model.ts
 │   │   ├── interceptors/
-│   │   │   ├── auth.interceptor.ts         
+│   │   │   ├── auth.interceptor.ts
 │   ├── shared/
 │   │   ├── components/
 │   │   │   ├── table/
-│   │   │   │   ├── table.component.ts    
+│   │   │   │   ├── table.component.ts
 │   │   │   │   ├── table.component.html
 │   ├── features/
-│   │   ├── tasks/                      
-│   │   │   ├── tasks.module.ts         
-│   │   │   ├── tasks-routing.module.ts 
-│   │   │   ├── components/               
-│   │   │   │   ├── task-list/          
+│   │   ├── tasks/
+│   │   │   ├── tasks.module.ts
+│   │   │   ├── tasks-routing.module.ts
+│   │   │   ├── components/
+│   │   │   │   ├── task-list/
 │   │   │   │   │   ├── task-list.component.ts
 │   │   │   │   │   ├── task-list.component.html
-│   │   │   │   ├── task-detail/        
+│   │   │   │   ├── task-detail/
 │   │   │   │   │   ├── task-detail.component.ts
 │   │   │   │   │   ├── task-detail.component.html
-│   │   │   │   ├── task-form/          
+│   │   │   │   ├── task-form/
 │   │   │   │   │   ├── task-form.component.ts
 │   │   │   │   │   ├── task-form.component.html
 │   │   │   ├── services/
-│   │   │   │   ├── task-api.service.ts 
+│   │   │   │   ├── task-api.service.ts
 │   │   │   ├── models/
 │   │   │   │   ├── task.model.ts
-│   │   │   │          
-│   │   │   ├── auth/                      
-│   │   │   ├── auth.module.ts         
-│   │   │   ├── auth-routing.module.ts 
-│   │   │   ├── components/               
-│   │   │   │   ├── login/          
+│   │   ├── auth/
+│   │   │   ├── auth.module.ts
+│   │   │   ├── auth-routing.module.ts
+│   │   │   ├── components/
+│   │   │   │   ├── login/
 │   │   │   │   │   ├── login.component.ts
 │   │   │   │   │   ├── login.component.html
 │   │   │   ├── guards/
-│   │   │   │   ├── auth.guard.ts    
+│   │   │   │   ├── auth.guard.ts
 │   │   │   ├── services/
-│   │   │   │   ├── auth.service.ts    
-│   ├── app.routes.ts                     
+│   │   │   │   ├── auth.service.ts
+│   ├── app.routes.ts
 │   ├── app.module.ts
+```
 
 ng generate class core/models/task --type=model
 ng generate service core/services/task
