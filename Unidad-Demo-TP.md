@@ -147,7 +147,7 @@ src/
 │   │   │   │   ├── auth.service.ts
 │   ├── app.routes.ts
 │   ├── app.module.ts
-```
+
 
 ng generate class core/models/task --type=model
 ng generate service core/services/task
@@ -156,6 +156,8 @@ ng generate component features/tasks/components/task-list
 ng generate component features/tasks/components/task-form
 ng generate module features/tasks --routing
 ng generate service features/tasks/services/task-api
+```
+
 
 #### Datos
 
