@@ -28,7 +28,7 @@ El sistema incluirá procesos intensivos que beneficiarán de la concurrencia y 
    - Paralelización de consultas a diferentes fuentes de datos.  
    - Uso de **Parallel LINQ (PLINQ)** para filtrar y analizar información.  
 
-4. **Notificaciones automáticas a clientes** (recordatorios de mantenimiento, promociones)  
+4. **Notificaciones automáticas a clientes** (recordatorios de mantenimiento, promociones)  - ** Opcional **
    - Uso de **colas de mensajes (RabbitMQ o Redis)** para evitar bloqueos en la aplicación.  
    - Implementación de **Jobs asíncronos** con `IHostedService`.  
 
