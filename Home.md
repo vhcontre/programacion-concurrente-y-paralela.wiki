@@ -39,3 +39,5 @@ A partir del conocimiento adquirido, los futuros profesionales serán capaces de
 -   Se han marcado las clases virtuales (💻) cada 15 días a partir del 04/04.
     
 -   Se han identificado los feriados con 📅 en las fechas correspondientes.
+
+-   [Calendario Académico 2025](https://www.unpaz.edu.ar/calendario-ciu?language_content_entity=es)
