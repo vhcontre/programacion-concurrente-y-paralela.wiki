@@ -164,8 +164,8 @@ ng generate service features/tasks/services/task-api
 >login
 ```json
 {
-	"username": "vcontreras",
-	"password": "Python$2024"
+	"username": "PCyP",
+	"password": "T9PPyC!DhmNyjKfkg"
 }
 ```
 >task
