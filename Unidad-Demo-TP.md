@@ -1,11 +1,12 @@
 
 ### Python entorno virtual
+```sh
 python -m venv venv
 venv\Scripts\activate
 
 pip install -r requirements.txt
 python run.py
-
+```
 ----
 >Cumplir ciertos requisitos previos en tu sistema:
 
