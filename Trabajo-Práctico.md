@@ -1,6 +1,6 @@
 # **Programación Concurrente y Paralela en .NET**  
 
-## **1. Dominio del Proyecto: Sistema de Gestión para Concesionarias de Autos 🚗**  
+## **1. Dominio del Proyecto: Sistema de Gestión para Concesionarias de Autos 🚗 (SSR Motors)**  
 El sistema permitirá administrar la venta y posventa de vehículos en concesionarias, abordando distintos aspectos clave:  
 
 🔹 **ABM de Clientes** (gestión de datos personales, historial de compras).  
