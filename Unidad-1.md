@@ -1,4 +1,4 @@
-# **📌 UNIDAD 1: INTRODUCCIÓN A LA PROGRAMACIÓN CONCURRENTE**
+# **📌 Unidad  1: Introducción a la Programación Concurrente**
 
 ## **👨‍🏫 1. Motivación de la Programación Concurrente**
 
