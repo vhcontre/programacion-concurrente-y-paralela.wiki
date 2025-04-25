@@ -43,7 +43,7 @@ class Program
 
 En este caso, el hilo principal espera a que `Tarea1` termine antes de continuar, demostrando una ejecución síncrona.
 
-
+<br/>
 
 ## **🔹 2. Invocación Remota de Procedimientos**
 
