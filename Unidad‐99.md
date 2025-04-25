@@ -202,7 +202,7 @@ Resultado de invocación remota: Respuesta del servidor remoto
 
 >Varios procedimientos remotos en paralelo y simulamos un error del servidor. Procedemos a detallar el programa a continuación:
 
-----------
+
 
  ✅ 1. **Varios procedimientos remotos en paralelo**
 
