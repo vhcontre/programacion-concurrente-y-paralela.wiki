@@ -66,13 +66,13 @@ class Program
 
 ```
 
-### 🔹 ¿Qué hace el programa en general?
+ 🔹 ¿Qué hace el programa en general?
 
 Este programa simula una **invocación a un procedimiento remoto**, como si estuviera llamando a un servidor a través de la red. Lo hace de forma **asíncrona**, utilizando `async` y `await`, y luego muestra la respuesta en la consola.
 
 ----------
 
-### 🔹 Análisis línea por línea
+ 🔹 Análisis línea por línea
 
 ```csharp
 using System;
@@ -171,7 +171,7 @@ Define una clase llamada `Program`, que es la entrada principal del programa.
 
 ----------
 
-### 🧠 ¿Qué aprendimos?
+ 🧠 ¿Qué aprendimos?
 
 -   Cómo usar `async` y `await` en C#.
     
@@ -182,7 +182,7 @@ Define una clase llamada `Program`, que es la entrada principal del programa.
 
 ----------
 
-### 🧪 Resultado en consola
+ 🧪 Resultado en consola
 
 Después de 1 segundo de espera, el programa imprime:
 
@@ -195,7 +195,7 @@ Resultado de invocación remota: Respuesta del servidor remoto
 
 ----------
 
-### ✅ 1. **Varios procedimientos remotos en paralelo**
+ ✅ 1. **Varios procedimientos remotos en paralelo**
 
 Usaremos `Task.WhenAll` para lanzar varias tareas al mismo tiempo y esperar sus respuestas.
 
@@ -229,7 +229,7 @@ class Program
 
 ```
 
-### 🔍 ¿Qué hace este código?
+ 🔍 **¿Qué hace este código?**
 
 -   Lanza 3 tareas **en paralelo**.
     
@@ -242,7 +242,7 @@ class Program
 
 ----------
 
-### ❌ 2. **Simular un error del servidor**
+ ❌ 2. **Simular un error del servidor**
 
 Usamos `try-catch` para manejar errores simulados. Aquí una de las tareas lanza una excepción.
 
@@ -280,7 +280,7 @@ class Program
 
 ```
 
-### 🔍 ¿Qué pasa aquí?
+ 🔍 **¿Qué pasa aquí?**
 
 -   Simula un servidor que **lanza un error** después de un delay.
     
@@ -293,9 +293,9 @@ class Program
 
 ----------
 
-### 🎓 Explicación paso a paso
+🎓 **Explicación paso a paso**
 
-### 🧩 ¿Qué aprenderemos aquí?
+🧩 ¿Qué aprenderemos aquí?
 
 1.  Cómo **ejecutar múltiples tareas asíncronas en paralelo**.
     
@@ -306,7 +306,7 @@ class Program
 
 ----------
 
-### 💻 Código explicado
+💻 Código explicado
 
 ```csharp
 using System;
@@ -406,7 +406,7 @@ class Program
 
 ----------
 
-### 📌 Resultado esperado en consola
+📌 Resultado esperado en consola
 
 ```text
 === RESULTADOS ===
@@ -420,7 +420,7 @@ class Program
 
 ----------
 
-### ✅ Ventajas de este enfoque
+✅ Ventajas de este enfoque
 
 -   **No se cae todo el sistema si un servidor falla**: cada error es controlado.
     
@@ -434,7 +434,7 @@ class Program
 >Vamos a implementar una mejora realista y muy útil: **reintentar automáticamente** cuando un servidor falla. Esto es algo común en redes inestables o APIs poco confiables.
 
 
-### 🎯 Objetivo
+🎯 **Objetivo**
 
 -   Si una llamada remota falla, **reintentar hasta 3 veces** (con un pequeño retraso entre intentos).
     
@@ -445,9 +445,9 @@ class Program
 
 ----------
 
-### 🧑‍🏫 Explicación de la lógica de reintentos
+🧑‍🏫 Explicación de la lógica de reintentos
 
-### 🔁 ¿Cómo funciona un reintento?
+🔁 ¿Cómo funciona un reintento?
 
 1.  Se intenta ejecutar una acción.
     
@@ -458,7 +458,7 @@ class Program
 
 ----------
 
-### 💻 Código completo con reintentos automáticos
+💻 Código completo con reintentos automáticos
 
 ```csharp
 using System;
@@ -569,7 +569,7 @@ class Program
 
 ----------
 
-### 🧪 Ejemplo de salida
+🧪 Ejemplo de salida
 
 ```text
 === RESULTADOS ===
@@ -583,7 +583,7 @@ class Program
 
 ----------
 
-### 🧠 ¿Qué aprendimos?
+🧠 ¿Qué aprendimos?
 
 -   Cómo manejar **reintentos automáticos** en llamadas remotas.
     
@@ -593,9 +593,6 @@ class Program
     
 
 ----------
-
-
-
 
 ### **🔹 3. Semáforos**
 
