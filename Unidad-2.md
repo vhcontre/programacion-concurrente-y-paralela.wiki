@@ -9,6 +9,11 @@
 Imagina un escenario donde un hilo necesita recibir datos de otro antes de continuar:
 
 ```csharp
+// Este programa demuestra el uso de hilos en C#.
+// Se crea un hilo secundario que ejecuta la función Tarea1,
+// mientras que el hilo principal espera a que termine el hilo secundario
+// antes de continuar con su ejecución.
+
 using System;
 using System.Threading;
 
@@ -16,17 +21,20 @@ class Program
 {
     static void Main()
     {
-        Thread t1 = new Thread(Tarea1);
-        t1.Start();
-        t1.Join();  // Espera que t1 termine antes de continuar
+        // Crear un nuevo hilo que ejecutará el método Tarea1.
+        Thread t1 = new(Tarea1);
+        t1.Start(); // Iniciar el hilo.
+        t1.Join();  // Esperar a que el hilo t1 termine.
 
+        // Mensaje del hilo principal después de que Tarea1 haya finalizado.
         Console.WriteLine("Hilo principal después de Tarea1.");
     }
 
     static void Tarea1()
     {
+        // Código que se ejecuta en el hilo secundario.
         Console.WriteLine("Tarea1 está ejecutándose...");
-        Thread.Sleep(1000); // Simula trabajo
+        Thread.Sleep(1000); // Simular un trabajo con una pausa de 1 segundo.
         Console.WriteLine("Tarea1 terminó.");
     }
 }
