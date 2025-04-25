@@ -599,7 +599,7 @@ class Program
     
 -   Cómo aplicar **patrones robustos y tolerantes a fallos** en sistemas distribuidos.
     
-
+<br/>
 
 ## **🔹 3. Semáforos**
 
