@@ -605,10 +605,7 @@ class Program
 
 **Definición:** Un **semáforo** es una variable que se utiliza para controlar el acceso a recursos compartidos entre varios hilos. Puede tener un valor binario (0 o 1) o múltiple (cuando varios hilos pueden acceder al recurso al mismo tiempo).
 
-**Ejemplo en C#:**
-
-
-## ✅ Código Documentado – Control de concurrencia con `Semaphore`
+✅ **Código** – Control de concurrencia con `Semaphore`
 
 ```csharp
 using System;
