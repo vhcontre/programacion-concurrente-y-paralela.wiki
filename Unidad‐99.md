@@ -202,7 +202,7 @@ Resultado de invocación remota: Respuesta del servidor remoto
 
 > Lanzaremos varios procedimientos remotos en paralelo y simularemos un error en el servidor. Procedemos a detallar el programa a continuación:
 
-
+<br/>
 
  ✅ 1. **Varios procedimientos remotos en paralelo**
 
@@ -296,11 +296,11 @@ class Program
 -   El `try-catch` en `Main` captura la excepción y muestra un mensaje de error.
     
 
-----------
+<br/>
 
 >Lanzar **múltiples invocaciones remotas en paralelo**, manejar **errores individualmente**, y cómo mostrar los resultados de cada una, ya sea éxito o fallo.
 
-----------
+<br/>
 
 🎓 **Explicación paso a paso**
 
@@ -438,10 +438,11 @@ class Program
 -   **Escalabilidad**: puedes agregar más servidores o llamadas sin cambiar la estructura.
     
 
-----------
+<br/>
 
 >Vamos a implementar una mejora realista y muy útil: **reintentar automáticamente** cuando un servidor falla. Esto es algo común en redes inestables o APIs poco confiables.
 
+<br/>
 
 🎯 **Objetivo**
 
