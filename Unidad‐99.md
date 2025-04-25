@@ -740,9 +740,6 @@ class Program
 
 🔍 **¿Qué estamos simulando aquí?**
 
-
-## ¿Qué estamos simulando aquí?
-
 Este programa usa un `Semaphore` para simular una situación donde múltiples clientes (hilos) intentan acceder a un recurso limitado (cajeros del banco). Solo un número limitado de clientes puede ser atendido a la vez. El resto debe esperar su turno.
 
 | Elemento del mundo real | Representación en código      | Descripción                                                                          |
