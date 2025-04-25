@@ -198,7 +198,8 @@ Después de 1 segundo de espera, el programa imprime:
 Resultado de invocación remota: Respuesta del servidor remoto
 
 ```
-----------
+<br/>
+
 >Varios procedimientos remotos en paralelo y simulamos un error del servidor. Procedemos a detallar el programa a continuación:
 
 ----------
