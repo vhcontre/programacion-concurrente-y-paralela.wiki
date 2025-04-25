@@ -200,7 +200,7 @@ Resultado de invocación remota: Respuesta del servidor remoto
 ```
 <br/>
 
->Varios procedimientos remotos en paralelo y simulamos un error del servidor. Procedemos a detallar el programa a continuación:
+> Lanzaremos varios procedimientos remotos en paralelo y simularemos un error en el servidor. Procedemos a detallar el programa a continuación:
 
 
 
