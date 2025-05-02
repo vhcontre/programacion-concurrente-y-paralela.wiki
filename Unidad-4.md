@@ -49,13 +49,13 @@ Este ejemplo demuestra cómo se pueden procesar datos en paralelo usando el patr
 
 ----------
 
-### 👨‍🏫 ¿Qué es el patrón Pipeline?
+### ¿Qué es el patrón Pipeline?
 
 Es un patrón de diseño que divide el procesamiento de datos en una serie de etapas independientes, donde la salida de una etapa puede ser la entrada de la siguiente. Aunque tradicionalmente estas etapas están encadenadas, aquí usamos tareas paralelas para procesar cada elemento individualmente, lo cual es una **forma concurrente del pipeline**.
 
 ----------
 
-### 📘 Paso a paso del código
+### Paso a paso del código
 
 ```csharp
 var data = new int[] { 1, 2, 3, 4, 5 };
@@ -138,7 +138,7 @@ static int ProcessData(int data)
 
 ----------
 
-### ✅ ¿Qué logramos con esto?
+### ¿Qué logramos con esto?
 
 -   **Paralelismo**: Cada elemento del array se procesa en su propia tarea.
     
@@ -149,7 +149,7 @@ static int ProcessData(int data)
 
 ----------
 
-### 🧠 ¿Podría mejorarse?
+### ¿Podría mejorarse?
 
 Un pipeline más realista podrías tener:
 
@@ -158,7 +158,99 @@ Un pipeline más realista podrías tener:
 -   Uso de `TPL Dataflow` o `Channels` en lugar de solo `Task.WhenAll`.
     
 
+Perfecto. Vamos a llevar el ejemplo anterior a un **pipeline encadenado más realista**, simulando **múltiples etapas de procesamiento** (como las que podrías encontrar en procesamiento de datos, imágenes, o flujo de eventos). Luego, más adelante, podemos profundizar en el patrón **Dataflow**.
+
 ----------
+
+### 🏗️ Pipeline Realista con Tareas Encadenadas en C#
+
+Cada dato pasará por **tres etapas secuenciales**, pero cada dato se procesa en paralelo con respecto a los demás.
+
+```csharp
+using System;
+using System.Linq;
+using System.Threading.Tasks;
+
+class Program
+{
+    static async Task Main()
+    {
+        var datos = new int[] { 1, 2, 3, 4, 5 };
+
+        // Ejecutar el pipeline para cada dato en paralelo
+        var resultados = await Task.WhenAll(
+            datos.Select(async dato =>
+            {
+                var etapa1 = await Etapa1Async(dato);
+                Console.WriteLine($"Dato {dato} → Etapa 1: {etapa1}");
+
+                var etapa2 = await Etapa2Async(etapa1);
+                Console.WriteLine($"Dato {dato} → Etapa 2: {etapa2}");
+
+                var etapa3 = await Etapa3Async(etapa2);
+                Console.WriteLine($"Dato {dato} → Etapa 3 (resultado final): {etapa3}");
+
+                return etapa3;
+            })
+        );
+
+        Console.WriteLine("\n=== Resultados finales ===");
+        foreach (var resultado in resultados)
+        {
+            Console.WriteLine($"Resultado: {resultado}");
+        }
+    }
+
+    static Task<int> Etapa1Async(int valor)
+    {
+        // Suma 1 al valor
+        return Task.FromResult(valor + 1);
+    }
+
+    static Task<int> Etapa2Async(int valor)
+    {
+        // Multiplica por 2
+        return Task.FromResult(valor * 2);
+    }
+
+    static Task<int> Etapa3Async(int valor)
+    {
+        // Resta 3
+        return Task.FromResult(valor - 3);
+    }
+}
+
+
+```
+
+----------
+
+### ¿Qué pasa aquí?
+
+1.  **Paralelismo entre datos**: Cada dato se procesa en su propia cadena de tareas.
+    
+2.  **Secuencia dentro del pipeline**: Las etapas se ejecutan en orden para cada dato (Etapa 1 → Etapa 2 → Etapa 3).
+    
+3.  **Task.WhenAll(...)** espera que todos los flujos de datos finalicen.
+    
+
+----------
+
+### Ejemplo visual de flujo para `dato = 2`:
+
+```
+2 --> Etapa1 (2+1 = 3)
+   --> Etapa2 (3*2 = 6)
+   --> Etapa3 (6-3 = 3)
+
+```
+
+Esto se hace para todos los datos al mismo tiempo, pero cada uno sigue esa misma cadena.
+
+
+
+
+
 
 ## 🔹 **🔄 Patrón "Dataflow"**
 
