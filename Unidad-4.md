@@ -225,7 +225,7 @@ class Program
 
 ----------
 
-### ¿Qué pasa aquí?
+### Detalle de la operación concurrente
 
 1.  **Paralelismo entre datos**: Cada dato se procesa en su propia cadena de tareas.
     
@@ -236,7 +236,7 @@ class Program
 
 ----------
 
-### Ejemplo visual de flujo para `dato = 2`:
+### Ejemplo visual del flujo:
 
 ```
 2 --> Etapa1 (2+1 = 3)
