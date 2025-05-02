@@ -6,7 +6,7 @@ En la programación concurrente, los **patrones de diseño** son soluciones reut
 
 Los patrones de diseño proporcionan una guía sobre cómo organizar la interacción entre los diferentes componentes de un sistema concurrente, haciendo que el código sea más claro y fácil de mantener.
 
-----------
+<br />
 
 ## 🔹 **💡 Patrón "Pipeline"**
 
@@ -247,10 +247,7 @@ class Program
 
 Esto se hace para todos los datos al mismo tiempo, pero cada uno sigue esa misma cadena.
 
-
-
-
-
+<br />
 
 ## 🔹 **🔄 Patrón "Dataflow"**
 
